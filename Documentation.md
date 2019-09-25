@@ -21,6 +21,8 @@ Priorities *must* follow this scheme:
 - `500`: Runtime user defined pillars are loaded at this point.
 - `501`-`999`: Values computed from previously defined pillars. User pillars **are** loaded. Those values can **not** be overridden by user.
 
+It is suggested and recommended to set priority in the middle of the interval you want. For example, if you need to add pillars after user values, a priority of `750` should be preferred.
+
 # States
 ## Naming
 
